@@ -18,7 +18,7 @@ and useful with or without the app.
 |---|---|---|
 | 📻 **[etere-cli](https://github.com/etere-ai/etere-cli)** | Tune a real shortwave radio from the terminal, or let your AI assistant do it. Command line and MCP server, no dependencies, receive only. | MIT |
 | 🔌 **[hardware](https://github.com/etere-ai/hardware)** | Which receivers and radios work, which are being built, and what is needed to add one. Ask for yours, or tell us how a test went. | CC0 |
-| 🌉 **Etere Bridge**, coming | A small Mac app that puts a USB receiver on your home network, with no Terminal. The code will be here with the first download. [Join the beta](https://etereai.com/beta/?try=bridge#join). | GPL |
+| 🌉 **[etere-bridge](https://github.com/etere-ai/etere-bridge)**, beta | A small Mac app that puts a USB receiver on your home network, with no Terminal. [Download it](https://github.com/etere-ai/etere-bridge/releases) and tell us how it went: it has not met a real receiver yet. | GPL |
 
 ## We are looking for contributors
 
