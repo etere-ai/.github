@@ -1,25 +1,42 @@
-<p align="center"><a href="https://etereai.com"><img src="https://raw.githubusercontent.com/etere-ai/.github/main/profile/icon.png" width="96" height="96" alt="Etere.AI icon"></a></p>
+<p align="center"><a href="https://etereai.com"><img src="https://raw.githubusercontent.com/etere-ai/.github/main/profile/banner.png" alt="Etere.AI: free tools and open code for people who listen and people who transmit"></a></p>
 
-<h1 align="center">Etere.AI</h1>
-
-<p align="center"><b>Free tools and open code for shortwave listeners and radio amateurs.</b><br>
-<a href="https://etereai.com">Website</a> · <a href="https://etereai.com/resources/">Resources</a> · <a href="https://etereai.com/beta/">Beta testing</a> · <a href="https://etereai.com/hardware-makers/">Hardware makers</a></p>
-
-![Etere.AI on the Mac: amber display, S-meter, tuning dial, spectrum and waterfall](https://raw.githubusercontent.com/etere-ai/.github/main/profile/mac.webp)
+<p align="center">
+<a href="https://etereai.com"><b>Website</b></a> ·
+<a href="https://etereai.com/resources/"><b>Free resources</b></a> ·
+<a href="https://etereai.com/beta/"><b>Beta testing</b></a> ·
+<a href="https://etereai.com/hardware-makers/"><b>Hardware makers</b></a> ·
+<a href="https://apps.apple.com/app/id6829725463"><b>App Store</b></a>
+</p>
 
 [Etere.AI](https://etereai.com) is a radio receiver for Mac, iPhone and iPad that looks and works like a transceiver on a
-desk. The app itself is not open source. The free programs around it are, and they live here.
+desk. The app is a commercial product and its source is not here. **What we build around it for everybody is**: free, open,
+and useful with or without the app.
 
-## Repositories
+## Projects
 
-- **[etere-cli](https://github.com/etere-ai/etere-cli)**: the `etere` command and the MCP server that let a terminal or an
-  AI assistant tune the radio. Receive only. MIT licence.
+| | What it does | Licence |
+|---|---|---|
+| 📻 **[etere-cli](https://github.com/etere-ai/etere-cli)** | Tune a real shortwave radio from the terminal, or let your AI assistant do it. Command line and MCP server, no dependencies, receive only. | MIT |
+| 🔌 **[hardware](https://github.com/etere-ai/hardware)** | Which receivers and radios work, which are being built, and what is needed to add one. Ask for yours, or tell us how a test went. | CC0 |
+| 🌉 **Etere Bridge**, coming | A small Mac app that puts a USB receiver on your home network, with no Terminal. The code will be here with the first download. [Join the beta](https://etereai.com/beta/?try=bridge#join). | GPL |
 
-## Take part
+## We are looking for contributors
 
-- **You have a receiver or a radio**: [try what is in beta](https://etereai.com/beta/) and tell us how it went.
-- **You build radio hardware**: [tell us about it](https://etereai.com/hardware-makers/), and we will say honestly whether we
-  can support it.
-- **You found a bug**: open an issue in its repository, or write to [info@etereai.com](mailto:info@etereai.com).
+You do not have to be a programmer. Pick what sounds like you:
 
-By Andrea Piani, La Palma, Canary Islands.
+- **You write JavaScript.** Start from a [good first issue](https://github.com/etere-ai/etere-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). The tests need neither the app nor a radio.
+- **You own a receiver or a radio.** We do not have them all. [Tell us how a test went](https://github.com/etere-ai/hardware/issues/new/choose): it is the most useful thing you can do.
+- **You know a protocol.** CAT, CI-V, TCI, OpenHPSDR, a USB receiver nobody has documented: [add what you know](https://github.com/etere-ai/hardware/blob/main/docs/adding-a-device.md).
+- **You build hardware.** [Write to us](https://etereai.com/hardware-makers/), and we will say honestly whether we can support it.
+- **You speak a language we get wrong.** The website is in 34 of them. [Tell us which sentence sounds odd](https://github.com/etere-ai/hardware/issues/new?template=language.yml).
+
+First time on GitHub? Read [how to contribute](https://github.com/etere-ai/.github/blob/main/CONTRIBUTING.md): it takes two minutes.
+
+## How we work
+
+- **Free means free.** No account, no adverts, no data collected by the programs you find here.
+- **We say what is not ready.** Until something has worked on a real receiver, the page says so.
+- **Credit where it is due.** We name the work we start from, and we respect its licence.
+- **Receive only.** Nothing here keys a transmitter.
+
+<sub>By Andrea Piani, La Palma, Canary Islands · <a href="mailto:info@etereai.com">info@etereai.com</a></sub>
