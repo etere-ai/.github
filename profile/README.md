@@ -19,11 +19,13 @@ and useful with or without the app.
 | 📻 **[etere-cli](https://github.com/etere-ai/etere-cli)** | Tune a real shortwave radio from the terminal, or let your AI assistant do it. Command line and MCP server, no dependencies, receive only. | MIT |
 | 🔌 **[hardware](https://github.com/etere-ai/hardware)** | Which receivers and radios work, which are being built, and what is needed to add one. Ask for yours, or tell us how a test went. | CC0 |
 | 🌉 **[etere-bridge](https://github.com/etere-ai/etere-bridge)**, beta | A small Mac app that puts a USB receiver on your home network, with no Terminal. [Download it](https://github.com/etere-ai/etere-bridge/releases) and tell us how it went: it has not met a real receiver yet. | GPL |
+| 🧩 **[module template](https://github.com/etere-ai/etere-cli/tree/main/module-template)**, beta | Make a module for the radio with one file, no programming, and [send it](https://etereai.com/marketplace/submit/) to the [marketplace](https://etereai.com/marketplace/). Free for everybody. | MIT |
 
 ## We are looking for contributors
 
 You do not have to be a programmer. Pick what sounds like you:
 
+- **You know a corner of the bands.** Put your stations in a [module](https://github.com/etere-ai/etere-cli/tree/main/module-template) and share it.
 - **You write JavaScript.** Start from a [good first issue](https://github.com/etere-ai/etere-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). The tests need neither the app nor a radio.
 - **You own a receiver or a radio.** We do not have them all. [Tell us how a test went](https://github.com/etere-ai/hardware/issues/new/choose): it is the most useful thing you can do.
 - **You know a protocol.** CAT, CI-V, TCI, OpenHPSDR, a USB receiver nobody has documented: [add what you know](https://github.com/etere-ai/hardware/blob/main/docs/adding-a-device.md).
