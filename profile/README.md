@@ -8,6 +8,8 @@
 <a href="https://apps.apple.com/app/id6829725463"><b>App Store</b></a>
 </p>
 
+<p align="center"><a href="https://apps.apple.com/app/id6829725463"><img src="https://etereai.com/img/store/apple-en.svg" height="48" alt="Download on the App Store"></a></p>
+
 [Etere.AI](https://etereai.com) is a radio receiver for Mac, iPhone and iPad that looks and works like a transceiver on a
 desk. The app is a commercial product and its source is not here. **What we build around it for everybody is**: free, open,
 and useful with or without the app.
