@@ -1,4 +1,4 @@
-<p align="center"><a href="https://etereai.com"><img src="https://raw.githubusercontent.com/etere-ai/.github/main/profile/banner.png" alt="Etere.AI: free tools and open code for people who listen and people who transmit"></a></p>
+<p align="center"><a href="https://etereai.com"><img src="https://raw.githubusercontent.com/etere-ai/.github/main/profile/banner.jpg" alt="Etere.AI: free tools and open code for people who listen and people who transmit"></a></p>
 
 <p align="center">
 <a href="https://etereai.com"><b>Website</b></a> ·
