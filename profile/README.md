@@ -22,14 +22,15 @@ and useful with or without the app.
 | 📻 **[etere-cli](https://github.com/etere-ai/etere-cli)** | Tune a real shortwave radio from the terminal, or let your AI assistant do it. Command line and MCP server, no dependencies, receive only. | MIT |
 | 🔌 **[hardware](https://github.com/etere-ai/hardware)** | Which receivers and radios work, which are being built, and what is needed to add one. Ask for yours, or tell us how a test went. | CC0 |
 | 🌉 **[etere-bridge](https://github.com/etere-ai/etere-bridge)**, beta | A small Mac app that puts a USB receiver on your home network, with no Terminal. [Download it](https://github.com/etere-ai/etere-bridge/releases) and tell us how it went: it has not met a real receiver yet. | GPL |
+| 🧪 **[Etere Hardware Simulator](https://github.com/etere-ai/etere-diy#etere-hardware-simulator)** | ESP32 boards with their real firmware, and radios for your programs to connect to: `rigctld`, Kenwood CAT, `rtl_tcp`. With a logic analyser, a command line and an MCP server for your AI. [Try it in the browser](https://etereai.com/esp32-simulator/), or `npx etere-simulator`. | MIT |
 | 🎛️ **[etere-diy](https://github.com/etere-ai/etere-diy)**, simulated | A tuning knob, a dial with a display and a shortwave SDR, made with an ESP32: schematics, circuit boards, printed cases. On a LILYGO T-Embed or an Elecrow CrowPanel Rotary there is nothing to build: [write the firmware from the page](https://etereai.com/hardware/diy/#write). Nobody has tried them on real boards yet. | MIT, CERN-OHL-P |
 | 🧩 **[modules](https://github.com/etere-ai/modules)**, beta | Make a module for the radio with one file, no programming, and [send it](https://etereai.com/modules/community/submit/). The ones we accept join the [community modules](https://etereai.com/modules/community/), free for everybody. | MIT |
 
 ### Build it yourself
 
 <p align="center">
-<a href="https://github.com/etere-ai/etere-diy/tree/main/hardware/knob"><img src="https://raw.githubusercontent.com/etere-ai/etere-diy/main/hardware/knob/photo.jpg" width="32%" alt="Etere Knob: a black case with a large orange knob and two keys"></a>
-<a href="https://github.com/etere-ai/etere-diy/tree/main/hardware/dial"><img src="https://raw.githubusercontent.com/etere-ai/etere-diy/main/hardware/dial/photo.jpg" width="32%" alt="Etere Dial: a case with a display, four keys and an orange knob"></a>
+<a href="https://github.com/etere-ai/etere-diy/tree/main/hardware/knob"><img src="https://raw.githubusercontent.com/etere-ai/etere-diy/main/hardware/knob/photo.jpg" width="32%" alt="Etere Knob: a graphite front with a turned aluminium knob and two keys"></a>
+<a href="https://github.com/etere-ai/etere-diy/tree/main/hardware/dial"><img src="https://raw.githubusercontent.com/etere-ai/etere-diy/main/hardware/dial/photo.jpg" width="32%" alt="Etere Dial: a graphite front with an amber display, four keys and an aluminium knob"></a>
 <a href="https://github.com/etere-ai/etere-diy/tree/main/hardware/rotary"><img src="https://raw.githubusercontent.com/etere-ai/etere-diy/main/hardware/rotary/photo.jpg" width="32%" alt="CrowPanel Rotary: a metal knob with the frequency on its round display"></a>
 </p>
 
