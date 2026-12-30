@@ -17,7 +17,7 @@
 </p>
 
 [Etere.AI](https://etereai.com) is a radio receiver for Mac, iPhone, iPad and
-Android that looks and works like a transceiver on a desk. The app is a commercial product and its source is not here. **What we build around it for everybody is**: free, open,
+<img src="https://raw.githubusercontent.com/etere-ai/.github/main/profile/logos/android.svg" height="16" alt=""> Android that looks and works like a transceiver on a desk. The app is a commercial product and its source is not here. **What we build around it for everybody is**: free, open,
 and useful with or without the app.
 
 ## Projects
